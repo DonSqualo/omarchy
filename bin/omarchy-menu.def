@@ -6,7 +6,7 @@
 
 # Main Menu
 Main	*		exit
-Main	Apps	󰀻	walker -p "Launch…"
+Main	Apps	󰀻	walker -p "Launch…" -m "desktopapplications"
 Main	Learn	󰧑	show_learn_menu
 Main	Trigger	󱓞	show_trigger_menu
 Main	Style		show_style_menu
